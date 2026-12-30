@@ -1,0 +1,44 @@
+# Local tooling / IDE
+.claude/
+.vscode/
+.idea/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Unity generated folders and local project files (future Unity project)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uild/
+[Bb]uilds/
+[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+
+# Local secrets and temporary files
+.env
+*.tmp
+*.log
+qa-evidence/
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/

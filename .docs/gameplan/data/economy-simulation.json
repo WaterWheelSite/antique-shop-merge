@@ -1,0 +1,42 @@
+{
+  "schema": "economy-simulation/1",
+  "runs": 10000,
+  "seed": 20261230,
+  "failures": [],
+  "failure_count": 0,
+  "all_completed": true,
+  "no_negative_balance": true,
+  "all_12_upgrades_affordable": true,
+  "earned": {
+    "min": 298,
+    "p50": 322.0,
+    "max": 338
+  },
+  "final_balance": {
+    "min": 58,
+    "p50": 82.0,
+    "max": 98
+  },
+  "minutes": {
+    "min": 120.8,
+    "p50": 162.8,
+    "p90": 195.9,
+    "max": 203.8
+  },
+  "assumptions": {
+    "base_minutes": {
+      "standard": 6.5,
+      "linked": 8.0,
+      "legacy": 14.0
+    },
+    "clean_rate_range": [
+      0.25,
+      0.9
+    ],
+    "speed_range": [
+      0.8,
+      1.35
+    ]
+  },
+  "pass": true
+}

@@ -1,0 +1,3333 @@
+{
+  "schema": "antiques/1",
+  "game": "Antique Shop Merge — The Shop of Forgotten Things",
+  "board": {
+    "columns": 7,
+    "rows": 9,
+    "cells": 63
+  },
+  "thread": {
+    "id": "ITM-THREAD-01",
+    "name": "Keepsake Thread"
+  },
+  "chapters": [
+    {
+      "id": "CH-01",
+      "title": "Dust & Brass",
+      "room": "The Front Room",
+      "active_slots": 1,
+      "mechanic": "MECH-001",
+      "mechanic_name": "Merge & Mend",
+      "palette": "warm walnut #5A3825, tarnished brass #B08D57, dusty cream #E8D8BD, rain-blue #5B7C99",
+      "light": "late-afternoon amber through rain-streaked shop glass",
+      "openingBeat": "STB-001",
+      "closingBeat": "STB-007",
+      "antiques": [
+        "ANT-01",
+        "ANT-02",
+        "ANT-03",
+        "ANT-04",
+        "ANT-05"
+      ]
+    },
+    {
+      "id": "CH-02",
+      "title": "The Listening Room",
+      "room": "The Listening Room",
+      "active_slots": 2,
+      "mechanic": "MECH-002",
+      "mechanic_name": "Two Restoration Drawers",
+      "palette": "burgundy #6B2E3F, warm oak #7A4E2D, piano-ivory #EDE0C8, candle-gold #E0A84B",
+      "light": "soft candle and gramophone-lamp glow across velvet and sheet music",
+      "openingBeat": "STB-008",
+      "closingBeat": "STB-014",
+      "antiques": [
+        "ANT-06",
+        "ANT-07",
+        "ANT-08",
+        "ANT-09",
+        "ANT-10"
+      ]
+    },
+    {
+      "id": "CH-03",
+      "title": "The House of Echoes",
+      "room": "The House of Echoes",
+      "active_slots": 2,
+      "mechanic": "MECH-003",
+      "mechanic_name": "Keepsake Thread",
+      "palette": "deep teal #2F5D62, aged parchment #E6D5B3, brass #C9A45C, plum #6B3F57",
+      "light": "cool stairwell light with warm brass lantern pools and drifting dust motes",
+      "openingBeat": "STB-015",
+      "closingBeat": "STB-021",
+      "antiques": [
+        "ANT-11",
+        "ANT-12",
+        "ANT-13",
+        "ANT-14",
+        "ANT-15"
+      ]
+    },
+    {
+      "id": "CH-04",
+      "title": "The Museum of Memories",
+      "room": "The Atrium",
+      "active_slots": 3,
+      "mechanic": "MECH-004",
+      "mechanic_name": "Three Drawers & Legacy Assembly",
+      "palette": "museum green #355C55, glass-dome gold #E0C27A, mahogany #5A2E24, dawn rose #E8A6A0",
+      "light": "clear dawn light through a glass dome with long soft shadows and floating dust",
+      "openingBeat": "STB-022",
+      "closingBeat": "STB-028",
+      "antiques": [
+        "ANT-16",
+        "ANT-17",
+        "ANT-18",
+        "ANT-19",
+        "ANT-20"
+      ]
+    }
+  ],
+  "antiques": [
+    {
+      "id": "ANT-01",
+      "chapter": "CH-01",
+      "order": 1,
+      "type": "standard",
+      "name": "The 5:10 Mantel Clock",
+      "finalName": "5:10 Mantel Clock",
+      "owner": "Thomas Vale",
+      "recipient": "Iris Vale",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-002",
+      "finalItem": "ITM-ANT01-F",
+      "items": [
+        {
+          "id": "ITM-ANT01-A1",
+          "name": "Cracked Walnut Case",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-01",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT01-A2",
+          "name": "Repaired Case",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-01",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT01-A3",
+          "name": "Mantel Clock Case",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-01",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT01-B1",
+          "name": "Tarnished Gear",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-01",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT01-B2",
+          "name": "Gear Pair",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-01",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT01-B3",
+          "name": "Clock Movement",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-01",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT01-F",
+          "name": "5:10 Mantel Clock",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-01",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT01-A1",
+        "ITM-ANT01-B1",
+        "ITM-ANT01-A1",
+        "ITM-ANT01-B1",
+        "ITM-ANT01-A1",
+        "ITM-ANT01-B1",
+        "ITM-ANT01-A1",
+        "ITM-ANT01-B1",
+        "ITM-ANT01-A1",
+        "ITM-ANT01-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT01-A1",
+            "ITM-ANT01-A1"
+          ],
+          "output": "ITM-ANT01-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT01-B1",
+            "ITM-ANT01-B1"
+          ],
+          "output": "ITM-ANT01-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT01-A2",
+            "ITM-ANT01-A2"
+          ],
+          "output": "ITM-ANT01-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT01-B2",
+            "ITM-ANT01-B2"
+          ],
+          "output": "ITM-ANT01-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT01-A3",
+            "ITM-ANT01-B3"
+          ],
+          "output": "ITM-ANT01-F"
+        }
+      ],
+      "story": "Thomas Vale stopped this clock at 5:10 so he would never miss the 5:10 again. Inside the case: 'For Iris — wait for me at the platform.'"
+    },
+    {
+      "id": "ANT-02",
+      "chapter": "CH-01",
+      "order": 2,
+      "type": "standard",
+      "name": "The Paper Moon Music Box",
+      "finalName": "Paper Moon Music Box",
+      "owner": "Lily Chen",
+      "recipient": "June Chen",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-003",
+      "finalItem": "ITM-ANT02-F",
+      "items": [
+        {
+          "id": "ITM-ANT02-A1",
+          "name": "Chipped Music Box Lid",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-02",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT02-A2",
+          "name": "Fitted Lid",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-02",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT02-A3",
+          "name": "Paper Moon Case",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-02",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT02-B1",
+          "name": "Bent Tine",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-02",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT02-B2",
+          "name": "Tuned Comb",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-02",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT02-B3",
+          "name": "Music Cylinder",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-02",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT02-F",
+          "name": "Paper Moon Music Box",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-02",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT02-A1",
+        "ITM-ANT02-B1",
+        "ITM-ANT02-A1",
+        "ITM-ANT02-B1",
+        "ITM-ANT02-A1",
+        "ITM-ANT02-B1",
+        "ITM-ANT02-A1",
+        "ITM-ANT02-B1",
+        "ITM-ANT02-A1",
+        "ITM-ANT02-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT02-A1",
+            "ITM-ANT02-A1"
+          ],
+          "output": "ITM-ANT02-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT02-B1",
+            "ITM-ANT02-B1"
+          ],
+          "output": "ITM-ANT02-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT02-A2",
+            "ITM-ANT02-A2"
+          ],
+          "output": "ITM-ANT02-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT02-B2",
+            "ITM-ANT02-B2"
+          ],
+          "output": "ITM-ANT02-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT02-A3",
+            "ITM-ANT02-B3"
+          ],
+          "output": "ITM-ANT02-F"
+        }
+      ],
+      "story": "Lily Chen sent this melody to her sister June, who left on the last boat before the canal froze. Thirty years later, June hums it back without knowing why."
+    },
+    {
+      "id": "ANT-03",
+      "chapter": "CH-01",
+      "order": 3,
+      "type": "standard",
+      "name": "The Bellows Camera",
+      "finalName": "Bellows Camera",
+      "owner": "Ada Voss",
+      "recipient": "Elliot & Elias Voss",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-004",
+      "finalItem": "ITM-ANT03-F",
+      "items": [
+        {
+          "id": "ITM-ANT03-A1",
+          "name": "Torn Bellows",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-03",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT03-A2",
+          "name": "Patched Bellows",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-03",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT03-A3",
+          "name": "Camera Body",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-03",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT03-B1",
+          "name": "Cloudy Lens",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-03",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT03-B2",
+          "name": "Polished Lens",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-03",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT03-B3",
+          "name": "Lens Assembly",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-03",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT03-F",
+          "name": "Bellows Camera",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-03",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT03-A1",
+        "ITM-ANT03-B1",
+        "ITM-ANT03-A1",
+        "ITM-ANT03-B1",
+        "ITM-ANT03-A1",
+        "ITM-ANT03-B1",
+        "ITM-ANT03-A1",
+        "ITM-ANT03-B1",
+        "ITM-ANT03-A1",
+        "ITM-ANT03-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT03-A1",
+            "ITM-ANT03-A1"
+          ],
+          "output": "ITM-ANT03-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT03-B1",
+            "ITM-ANT03-B1"
+          ],
+          "output": "ITM-ANT03-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT03-A2",
+            "ITM-ANT03-A2"
+          ],
+          "output": "ITM-ANT03-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT03-B2",
+            "ITM-ANT03-B2"
+          ],
+          "output": "ITM-ANT03-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT03-A3",
+            "ITM-ANT03-B3"
+          ],
+          "output": "ITM-ANT03-F"
+        }
+      ],
+      "story": "Ada Voss photographed the Salt Marsh Expedition with Elias laughing beside her. On the back: 'We don't keep what's valuable, Elliot. We keep what's unfinished.'"
+    },
+    {
+      "id": "ANT-04",
+      "chapter": "CH-01",
+      "order": 4,
+      "type": "standard",
+      "name": "The Kettle That Sang",
+      "finalName": "Kettle That Sang",
+      "owner": "Samuel Okoro",
+      "recipient": "Beatrice Okoro",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-005",
+      "finalItem": "ITM-ANT04-F",
+      "items": [
+        {
+          "id": "ITM-ANT04-A1",
+          "name": "Dented Kettle Body",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-04",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT04-A2",
+          "name": "Beaten Copper Body",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-04",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT04-A3",
+          "name": "Copper Kettle",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-04",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT04-B1",
+          "name": "Loose Whistle Cap",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-04",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT04-B2",
+          "name": "Fitted Whistle",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-04",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT04-B3",
+          "name": "Singing Spout",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-04",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT04-F",
+          "name": "Kettle That Sang",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-04",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT04-A1",
+        "ITM-ANT04-B1",
+        "ITM-ANT04-A1",
+        "ITM-ANT04-B1",
+        "ITM-ANT04-A1",
+        "ITM-ANT04-B1",
+        "ITM-ANT04-A1",
+        "ITM-ANT04-B1",
+        "ITM-ANT04-A1",
+        "ITM-ANT04-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT04-A1",
+            "ITM-ANT04-A1"
+          ],
+          "output": "ITM-ANT04-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT04-B1",
+            "ITM-ANT04-B1"
+          ],
+          "output": "ITM-ANT04-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT04-A2",
+            "ITM-ANT04-A2"
+          ],
+          "output": "ITM-ANT04-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT04-B2",
+            "ITM-ANT04-B2"
+          ],
+          "output": "ITM-ANT04-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT04-A3",
+            "ITM-ANT04-B3"
+          ],
+          "output": "ITM-ANT04-F"
+        }
+      ],
+      "story": "Samuel Okoro repaired this kettle to ask Beatrice to marry him; she said yes before the water boiled. The note inside: 'Kettle's yours. So am I.'"
+    },
+    {
+      "id": "ANT-05",
+      "chapter": "CH-01",
+      "order": 5,
+      "type": "standard",
+      "name": "The Blue Ribbon Locket",
+      "finalName": "Blue Ribbon Locket",
+      "owner": "Mara Nadir",
+      "recipient": "Sana Nadir",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-006",
+      "finalItem": "ITM-ANT05-F",
+      "items": [
+        {
+          "id": "ITM-ANT05-A1",
+          "name": "Scratched Silver Case",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-05",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT05-A2",
+          "name": "Polished Locket Case",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-05",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT05-A3",
+          "name": "Locket Shell",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-05",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT05-B1",
+          "name": "Faded Portrait",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-05",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT05-B2",
+          "name": "Restored Portrait",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-05",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT05-B3",
+          "name": "Portrait Hinge",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-05",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT05-F",
+          "name": "Blue Ribbon Locket",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-05",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT05-A1",
+        "ITM-ANT05-B1",
+        "ITM-ANT05-A1",
+        "ITM-ANT05-B1",
+        "ITM-ANT05-A1",
+        "ITM-ANT05-B1",
+        "ITM-ANT05-A1",
+        "ITM-ANT05-B1",
+        "ITM-ANT05-A1",
+        "ITM-ANT05-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT05-A1",
+            "ITM-ANT05-A1"
+          ],
+          "output": "ITM-ANT05-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT05-B1",
+            "ITM-ANT05-B1"
+          ],
+          "output": "ITM-ANT05-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT05-A2",
+            "ITM-ANT05-A2"
+          ],
+          "output": "ITM-ANT05-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT05-B2",
+            "ITM-ANT05-B2"
+          ],
+          "output": "ITM-ANT05-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT05-A3",
+            "ITM-ANT05-B3"
+          ],
+          "output": "ITM-ANT05-F"
+        }
+      ],
+      "story": "Mara Nadir left her locket for a daughter too young to remember her face. Sana has kept the same smile in every class photo since."
+    },
+    {
+      "id": "ANT-06",
+      "chapter": "CH-02",
+      "order": 6,
+      "type": "standard",
+      "name": "The Heartwood Violin",
+      "finalName": "Heartwood Violin",
+      "owner": "Anton Rusk",
+      "recipient": "Mira Rusk",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-009",
+      "finalItem": "ITM-ANT06-F",
+      "items": [
+        {
+          "id": "ITM-ANT06-A1",
+          "name": "Cracked Spruce Belly",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-06",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT06-A2",
+          "name": "Fitted Belly",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-06",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT06-A3",
+          "name": "Violin Body",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-06",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT06-B1",
+          "name": "Unstrung Neck",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-06",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT06-B2",
+          "name": "Carved Neck",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-06",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT06-B3",
+          "name": "String Assembly",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-06",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT06-F",
+          "name": "Heartwood Violin",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-06",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT06-A1",
+        "ITM-ANT06-B1",
+        "ITM-ANT06-A1",
+        "ITM-ANT06-B1",
+        "ITM-ANT06-A1",
+        "ITM-ANT06-B1",
+        "ITM-ANT06-A1",
+        "ITM-ANT06-B1",
+        "ITM-ANT06-A1",
+        "ITM-ANT06-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT06-A1",
+            "ITM-ANT06-A1"
+          ],
+          "output": "ITM-ANT06-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT06-B1",
+            "ITM-ANT06-B1"
+          ],
+          "output": "ITM-ANT06-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT06-A2",
+            "ITM-ANT06-A2"
+          ],
+          "output": "ITM-ANT06-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT06-B2",
+            "ITM-ANT06-B2"
+          ],
+          "output": "ITM-ANT06-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT06-A3",
+            "ITM-ANT06-B3"
+          ],
+          "output": "ITM-ANT06-F"
+        }
+      ],
+      "story": "Anton Rusk built this violin for his son Pavel, who left the same week it was finished. Pavel's granddaughter Mira plays the first note; the room seems to breathe."
+    },
+    {
+      "id": "ANT-07",
+      "chapter": "CH-02",
+      "order": 7,
+      "type": "standard",
+      "name": "The Rain Barrel Gramophone",
+      "finalName": "Rain Barrel Gramophone",
+      "owner": "Cora Bell",
+      "recipient": "Devon Bell",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-010",
+      "finalItem": "ITM-ANT07-F",
+      "items": [
+        {
+          "id": "ITM-ANT07-A1",
+          "name": "Warped Horn",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-07",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT07-A2",
+          "name": "Reshaped Horn",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-07",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT07-A3",
+          "name": "Brass Horn",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-07",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT07-B1",
+          "name": "Dusty Turntable",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-07",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT07-B2",
+          "name": "Oiled Turntable",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-07",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT07-B3",
+          "name": "Crank & Needle",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-07",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT07-F",
+          "name": "Rain Barrel Gramophone",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-07",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT07-A1",
+        "ITM-ANT07-B1",
+        "ITM-ANT07-A1",
+        "ITM-ANT07-B1",
+        "ITM-ANT07-A1",
+        "ITM-ANT07-B1",
+        "ITM-ANT07-A1",
+        "ITM-ANT07-B1",
+        "ITM-ANT07-A1",
+        "ITM-ANT07-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT07-A1",
+            "ITM-ANT07-A1"
+          ],
+          "output": "ITM-ANT07-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT07-B1",
+            "ITM-ANT07-B1"
+          ],
+          "output": "ITM-ANT07-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT07-A2",
+            "ITM-ANT07-A2"
+          ],
+          "output": "ITM-ANT07-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT07-B2",
+            "ITM-ANT07-B2"
+          ],
+          "output": "ITM-ANT07-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT07-A3",
+            "ITM-ANT07-B3"
+          ],
+          "output": "ITM-ANT07-F"
+        }
+      ],
+      "story": "Cora Bell recorded 'Lantern Quay' for the night shift at the canal lock. Her niece Devon finds the record still sounds like the tide coming in."
+    },
+    {
+      "id": "ANT-08",
+      "chapter": "CH-02",
+      "order": 8,
+      "type": "standard",
+      "name": "The Tin Soldier Drum",
+      "finalName": "Tin Soldier Drum",
+      "owner": "Wren Halloway",
+      "recipient": "Owen Pike",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-011",
+      "finalItem": "ITM-ANT08-F",
+      "items": [
+        {
+          "id": "ITM-ANT08-A1",
+          "name": "Dented Tin Shell",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-08",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT08-A2",
+          "name": "Hammered Shell",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-08",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT08-A3",
+          "name": "Tin Drum Body",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-08",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT08-B1",
+          "name": "Slack Drumhead",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-08",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT08-B2",
+          "name": "Tight Drumhead",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-08",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT08-B3",
+          "name": "Tension Ropes",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-08",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT08-F",
+          "name": "Tin Soldier Drum",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-08",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT08-A1",
+        "ITM-ANT08-B1",
+        "ITM-ANT08-A1",
+        "ITM-ANT08-B1",
+        "ITM-ANT08-A1",
+        "ITM-ANT08-B1",
+        "ITM-ANT08-A1",
+        "ITM-ANT08-B1",
+        "ITM-ANT08-A1",
+        "ITM-ANT08-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT08-A1",
+            "ITM-ANT08-A1"
+          ],
+          "output": "ITM-ANT08-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT08-B1",
+            "ITM-ANT08-B1"
+          ],
+          "output": "ITM-ANT08-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT08-A2",
+            "ITM-ANT08-A2"
+          ],
+          "output": "ITM-ANT08-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT08-B2",
+            "ITM-ANT08-B2"
+          ],
+          "output": "ITM-ANT08-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT08-A3",
+            "ITM-ANT08-B3"
+          ],
+          "output": "ITM-ANT08-F"
+        }
+      ],
+      "story": "Wren Halloway left his drum for Owen, promising to return before the carnival ended. Owen kept the beat in his toy shop for fifty years; tomorrow he returns it with two tickets."
+    },
+    {
+      "id": "ANT-09",
+      "chapter": "CH-02",
+      "order": 9,
+      "type": "standard",
+      "name": "The Midnight Accordion",
+      "finalName": "Midnight Accordion",
+      "owner": "Jules Marchand",
+      "recipient": "Celine Marchand",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-012",
+      "finalItem": "ITM-ANT09-F",
+      "items": [
+        {
+          "id": "ITM-ANT09-A1",
+          "name": "Cracked Accordion Bellows",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-09",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT09-A2",
+          "name": "Re-glued Bellows",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-09",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT09-A3",
+          "name": "Accordion Bellows",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-09",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT09-B1",
+          "name": "Stuck Reed",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-09",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT09-B2",
+          "name": "Tuned Reed",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-09",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT09-B3",
+          "name": "Reed Board",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-09",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT09-F",
+          "name": "Midnight Accordion",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-09",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT09-A1",
+        "ITM-ANT09-B1",
+        "ITM-ANT09-A1",
+        "ITM-ANT09-B1",
+        "ITM-ANT09-A1",
+        "ITM-ANT09-B1",
+        "ITM-ANT09-A1",
+        "ITM-ANT09-B1",
+        "ITM-ANT09-A1",
+        "ITM-ANT09-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT09-A1",
+            "ITM-ANT09-A1"
+          ],
+          "output": "ITM-ANT09-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT09-B1",
+            "ITM-ANT09-B1"
+          ],
+          "output": "ITM-ANT09-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT09-A2",
+            "ITM-ANT09-A2"
+          ],
+          "output": "ITM-ANT09-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT09-B2",
+            "ITM-ANT09-B2"
+          ],
+          "output": "ITM-ANT09-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT09-A3",
+            "ITM-ANT09-B3"
+          ],
+          "output": "ITM-ANT09-F"
+        }
+      ],
+      "story": "Jules Marchand played this accordion for every crew that left Alderwick hungry. His granddaughter Celine sets the table for one more chair."
+    },
+    {
+      "id": "ANT-10",
+      "chapter": "CH-02",
+      "order": 10,
+      "type": "standard",
+      "name": "The Swan-Neck Harp",
+      "finalName": "Swan-Neck Harp",
+      "owner": "Elowen Pryce",
+      "recipient": "Ada Voss",
+      "basePatina": 10,
+      "cleanTaps": 8,
+      "memoryBeat": "STB-013",
+      "finalItem": "ITM-ANT10-F",
+      "items": [
+        {
+          "id": "ITM-ANT10-A1",
+          "name": "Splintered Frame",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-10",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT10-A2",
+          "name": "Joined Frame",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-10",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT10-A3",
+          "name": "Harp Frame",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-10",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT10-B1",
+          "name": "Missing String",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-10",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT10-B2",
+          "name": "Restrung Set",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-10",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT10-B3",
+          "name": "String Pillar",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-10",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT10-F",
+          "name": "Swan-Neck Harp",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-10",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT10-A1",
+        "ITM-ANT10-B1",
+        "ITM-ANT10-A1",
+        "ITM-ANT10-B1",
+        "ITM-ANT10-A1",
+        "ITM-ANT10-B1",
+        "ITM-ANT10-A1",
+        "ITM-ANT10-B1",
+        "ITM-ANT10-A1",
+        "ITM-ANT10-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT10-A1",
+            "ITM-ANT10-A1"
+          ],
+          "output": "ITM-ANT10-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT10-B1",
+            "ITM-ANT10-B1"
+          ],
+          "output": "ITM-ANT10-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT10-A2",
+            "ITM-ANT10-A2"
+          ],
+          "output": "ITM-ANT10-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT10-B2",
+            "ITM-ANT10-B2"
+          ],
+          "output": "ITM-ANT10-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT10-A3",
+            "ITM-ANT10-B3"
+          ],
+          "output": "ITM-ANT10-F"
+        }
+      ],
+      "story": "Elowen Pryce kept this harp for the student who never came to her final lesson. The student was Ada Voss. The song was for a boy who forgot how to sit still: Elias."
+    },
+    {
+      "id": "ANT-11",
+      "chapter": "CH-03",
+      "order": 11,
+      "type": "linked",
+      "name": "The Cartographer's Compass",
+      "finalName": "Cartographer's Compass",
+      "owner": "Edwin Marlow",
+      "recipient": "The people of Alderwick",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-016",
+      "finalItem": "ITM-ANT11-F",
+      "items": [
+        {
+          "id": "ITM-ANT11-A1",
+          "name": "Dented Brass Case",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-11",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT11-A2",
+          "name": "Burnished Case",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-11",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT11-A3",
+          "name": "Compass Case",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-11",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT11-B1",
+          "name": "Stiff Needle",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-11",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT11-B2",
+          "name": "Balanced Needle",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-11",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT11-B3",
+          "name": "Compass Dial",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-11",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT11-U",
+          "name": "Open Compass",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-11",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT11-F",
+          "name": "Cartographer's Compass",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-11",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT11-A1",
+        "ITM-ANT11-B1",
+        "ITM-ANT11-A1",
+        "ITM-ANT11-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT11-A1",
+        "ITM-ANT11-B1",
+        "ITM-ANT11-A1",
+        "ITM-ANT11-B1",
+        "ITM-ANT11-A1",
+        "ITM-ANT11-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT11-A1",
+            "ITM-ANT11-A1"
+          ],
+          "output": "ITM-ANT11-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT11-B1",
+            "ITM-ANT11-B1"
+          ],
+          "output": "ITM-ANT11-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT11-A2",
+            "ITM-ANT11-A2"
+          ],
+          "output": "ITM-ANT11-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT11-B2",
+            "ITM-ANT11-B2"
+          ],
+          "output": "ITM-ANT11-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT11-A3",
+            "ITM-ANT11-B3"
+          ],
+          "output": "ITM-ANT11-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT11-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT11-F"
+        }
+      ],
+      "story": "Edwin Marlow mapped a route under Lantern Quay that the old canal guides called the Thread. The needle points not north, but home."
+    },
+    {
+      "id": "ANT-12",
+      "chapter": "CH-03",
+      "order": 12,
+      "type": "linked",
+      "name": "The Cipher Writing Slope",
+      "finalName": "Cipher Writing Slope",
+      "owner": "Constance Pike",
+      "recipient": "Nell Quill & the shop",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-017",
+      "finalItem": "ITM-ANT12-F",
+      "items": [
+        {
+          "id": "ITM-ANT12-A1",
+          "name": "Loose Veneer Panel",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-12",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT12-A2",
+          "name": "Glued Panel",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-12",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT12-A3",
+          "name": "Writing Slope",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-12",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT12-B1",
+          "name": "Jammed Secret Drawer",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-12",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT12-B2",
+          "name": "Freed Drawer",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-12",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT12-B3",
+          "name": "Lock & Key",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-12",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT12-U",
+          "name": "Open Writing Slope",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-12",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT12-F",
+          "name": "Cipher Writing Slope",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-12",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT12-A1",
+        "ITM-ANT12-B1",
+        "ITM-ANT12-A1",
+        "ITM-ANT12-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT12-A1",
+        "ITM-ANT12-B1",
+        "ITM-ANT12-A1",
+        "ITM-ANT12-B1",
+        "ITM-ANT12-A1",
+        "ITM-ANT12-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT12-A1",
+            "ITM-ANT12-A1"
+          ],
+          "output": "ITM-ANT12-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT12-B1",
+            "ITM-ANT12-B1"
+          ],
+          "output": "ITM-ANT12-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT12-A2",
+            "ITM-ANT12-A2"
+          ],
+          "output": "ITM-ANT12-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT12-B2",
+            "ITM-ANT12-B2"
+          ],
+          "output": "ITM-ANT12-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT12-A3",
+            "ITM-ANT12-B3"
+          ],
+          "output": "ITM-ANT12-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT12-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT12-F"
+        }
+      ],
+      "story": "Constance Pike kept the first unclaimed-things ledger behind this desk. Her rule, in ink: 'Nothing is worthless once someone is willing to listen.'"
+    },
+    {
+      "id": "ANT-13",
+      "chapter": "CH-03",
+      "order": 13,
+      "type": "linked",
+      "name": "The Porcelain Swallow Vase",
+      "finalName": "Porcelain Swallow Vase",
+      "owner": "Mei Lin",
+      "recipient": "Lian",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-018",
+      "finalItem": "ITM-ANT13-F",
+      "items": [
+        {
+          "id": "ITM-ANT13-A1",
+          "name": "Broken Porcelain Shard",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-13",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT13-A2",
+          "name": "Joined Shard",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-13",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT13-A3",
+          "name": "Vase Body",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-13",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT13-B1",
+          "name": "Chipped Rim",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-13",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT13-B2",
+          "name": "Gilded Rim",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-13",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT13-B3",
+          "name": "Swallow Motif",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-13",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT13-U",
+          "name": "Open Swallow Vase",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-13",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT13-F",
+          "name": "Porcelain Swallow Vase",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-13",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT13-A1",
+        "ITM-ANT13-B1",
+        "ITM-ANT13-A1",
+        "ITM-ANT13-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT13-A1",
+        "ITM-ANT13-B1",
+        "ITM-ANT13-A1",
+        "ITM-ANT13-B1",
+        "ITM-ANT13-A1",
+        "ITM-ANT13-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT13-A1",
+            "ITM-ANT13-A1"
+          ],
+          "output": "ITM-ANT13-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT13-B1",
+            "ITM-ANT13-B1"
+          ],
+          "output": "ITM-ANT13-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT13-A2",
+            "ITM-ANT13-A2"
+          ],
+          "output": "ITM-ANT13-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT13-B2",
+            "ITM-ANT13-B2"
+          ],
+          "output": "ITM-ANT13-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT13-A3",
+            "ITM-ANT13-B3"
+          ],
+          "output": "ITM-ANT13-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT13-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT13-F"
+        }
+      ],
+      "story": "Mei Lin fired two swallow vases; one crossed the sea with her sister, one stayed on the Quay. A letter tucked inside: 'When the swallows face each other, we are both home.'"
+    },
+    {
+      "id": "ANT-14",
+      "chapter": "CH-03",
+      "order": 14,
+      "type": "linked",
+      "name": "The Lighthouse Lantern",
+      "finalName": "Lighthouse Lantern",
+      "owner": "Bram Tulley",
+      "recipient": "Alderwick Lighthouse Trust",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-019",
+      "finalItem": "ITM-ANT14-F",
+      "items": [
+        {
+          "id": "ITM-ANT14-A1",
+          "name": "Rusted Lantern Frame",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-14",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT14-A2",
+          "name": "Scraped Frame",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-14",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT14-A3",
+          "name": "Lantern Body",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-14",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT14-B1",
+          "name": "Clouded Fresnel Lens",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-14",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT14-B2",
+          "name": "Cleared Lens",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-14",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT14-B3",
+          "name": "Oil Burner",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-14",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT14-U",
+          "name": "Unlit Lantern",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-14",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT14-F",
+          "name": "Lighthouse Lantern",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-14",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT14-A1",
+        "ITM-ANT14-B1",
+        "ITM-ANT14-A1",
+        "ITM-ANT14-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT14-A1",
+        "ITM-ANT14-B1",
+        "ITM-ANT14-A1",
+        "ITM-ANT14-B1",
+        "ITM-ANT14-A1",
+        "ITM-ANT14-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT14-A1",
+            "ITM-ANT14-A1"
+          ],
+          "output": "ITM-ANT14-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT14-B1",
+            "ITM-ANT14-B1"
+          ],
+          "output": "ITM-ANT14-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT14-A2",
+            "ITM-ANT14-A2"
+          ],
+          "output": "ITM-ANT14-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT14-B2",
+            "ITM-ANT14-B2"
+          ],
+          "output": "ITM-ANT14-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT14-A3",
+            "ITM-ANT14-B3"
+          ],
+          "output": "ITM-ANT14-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT14-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT14-F"
+        }
+      ],
+      "story": "Bram Tulley lit the lighthouse with this lantern for forty winters. A tag in his hand: 'For the shop that kept my boy's story safe.'"
+    },
+    {
+      "id": "ANT-15",
+      "chapter": "CH-03",
+      "order": 15,
+      "type": "linked",
+      "name": "The Glass-Plate Projector",
+      "finalName": "Glass-Plate Projector",
+      "owner": "Ada & Elias Voss",
+      "recipient": "Elliot Voss",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-020",
+      "finalItem": "ITM-ANT15-F",
+      "items": [
+        {
+          "id": "ITM-ANT15-A1",
+          "name": "Cracked Wooden Hood",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-15",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT15-A2",
+          "name": "Repaired Hood",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-15",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT15-A3",
+          "name": "Projector Body",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-15",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT15-B1",
+          "name": "Brittle Film Gate",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-15",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT15-B2",
+          "name": "Freed Gate",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-15",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT15-B3",
+          "name": "Glass-Plate Carrier",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-15",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT15-U",
+          "name": "Open Projector",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-15",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT15-F",
+          "name": "Glass-Plate Projector",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-15",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT15-A1",
+        "ITM-ANT15-B1",
+        "ITM-ANT15-A1",
+        "ITM-ANT15-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT15-A1",
+        "ITM-ANT15-B1",
+        "ITM-ANT15-A1",
+        "ITM-ANT15-B1",
+        "ITM-ANT15-A1",
+        "ITM-ANT15-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT15-A1",
+            "ITM-ANT15-A1"
+          ],
+          "output": "ITM-ANT15-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT15-B1",
+            "ITM-ANT15-B1"
+          ],
+          "output": "ITM-ANT15-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT15-A2",
+            "ITM-ANT15-A2"
+          ],
+          "output": "ITM-ANT15-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT15-B2",
+            "ITM-ANT15-B2"
+          ],
+          "output": "ITM-ANT15-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT15-A3",
+            "ITM-ANT15-B3"
+          ],
+          "output": "ITM-ANT15-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT15-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT15-F"
+        }
+      ],
+      "story": "The glass slides show Elias and half of Alderwick carrying crates out of a flooded archive. They were not fleeing. They were making room for the stories to come home."
+    },
+    {
+      "id": "ANT-16",
+      "chapter": "CH-04",
+      "order": 16,
+      "type": "linked",
+      "name": "The Meridian Sundial",
+      "finalName": "Meridian Sundial",
+      "owner": "The Founders' Circle",
+      "recipient": "Alderwick",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-023",
+      "finalItem": "ITM-ANT16-F",
+      "items": [
+        {
+          "id": "ITM-ANT16-A1",
+          "name": "Stained Stone Base",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-16",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT16-A2",
+          "name": "Cleaned Base",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-16",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT16-A3",
+          "name": "Sundial Pedestal",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-16",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT16-B1",
+          "name": "Tilted Brass Gnomon",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-16",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT16-B2",
+          "name": "Aligned Gnomon",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-16",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT16-B3",
+          "name": "Sundial Plate",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-16",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT16-U",
+          "name": "Open Sundial",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-16",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT16-F",
+          "name": "Meridian Sundial",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-16",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT16-A1",
+        "ITM-ANT16-B1",
+        "ITM-ANT16-A1",
+        "ITM-ANT16-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT16-A1",
+        "ITM-ANT16-B1",
+        "ITM-ANT16-A1",
+        "ITM-ANT16-B1",
+        "ITM-ANT16-A1",
+        "ITM-ANT16-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT16-A1",
+            "ITM-ANT16-A1"
+          ],
+          "output": "ITM-ANT16-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT16-B1",
+            "ITM-ANT16-B1"
+          ],
+          "output": "ITM-ANT16-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT16-A2",
+            "ITM-ANT16-A2"
+          ],
+          "output": "ITM-ANT16-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT16-B2",
+            "ITM-ANT16-B2"
+          ],
+          "output": "ITM-ANT16-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT16-A3",
+            "ITM-ANT16-B3"
+          ],
+          "output": "ITM-ANT16-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT16-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT16-F"
+        }
+      ],
+      "story": "The Founders' Circle set this sundial to mark the hour the Quay was saved from the great flood. The shadow falls on a door: the lighthouse gate."
+    },
+    {
+      "id": "ANT-17",
+      "chapter": "CH-04",
+      "order": 17,
+      "type": "linked",
+      "name": "The Steam Calliope",
+      "finalName": "Steam Calliope",
+      "owner": "Rosalie Hart",
+      "recipient": "Pip Hart",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-024",
+      "finalItem": "ITM-ANT17-F",
+      "items": [
+        {
+          "id": "ITM-ANT17-A1",
+          "name": "Clogged Whistle Pipe",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-17",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT17-A2",
+          "name": "Cleared Pipe",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-17",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT17-A3",
+          "name": "Calliope Whistles",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-17",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT17-B1",
+          "name": "Cracked Boiler Shell",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-17",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT17-B2",
+          "name": "Patched Boiler",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-17",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT17-B3",
+          "name": "Steam Chest",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-17",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT17-U",
+          "name": "Open Calliope",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-17",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT17-F",
+          "name": "Steam Calliope",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-17",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT17-A1",
+        "ITM-ANT17-B1",
+        "ITM-ANT17-A1",
+        "ITM-ANT17-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT17-A1",
+        "ITM-ANT17-B1",
+        "ITM-ANT17-A1",
+        "ITM-ANT17-B1",
+        "ITM-ANT17-A1",
+        "ITM-ANT17-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT17-A1",
+            "ITM-ANT17-A1"
+          ],
+          "output": "ITM-ANT17-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT17-B1",
+            "ITM-ANT17-B1"
+          ],
+          "output": "ITM-ANT17-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT17-A2",
+            "ITM-ANT17-A2"
+          ],
+          "output": "ITM-ANT17-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT17-B2",
+            "ITM-ANT17-B2"
+          ],
+          "output": "ITM-ANT17-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT17-A3",
+            "ITM-ANT17-B3"
+          ],
+          "output": "ITM-ANT17-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT17-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT17-F"
+        }
+      ],
+      "story": "Rosalie Hart played this calliope to call the lost home from the fair. Her great-granddaughter Pip hears the first note and knows the route back to Alderwick."
+    },
+    {
+      "id": "ANT-18",
+      "chapter": "CH-04",
+      "order": 18,
+      "type": "linked",
+      "name": "The Whispering Typewriter",
+      "finalName": "Whispering Typewriter",
+      "owner": "Ines Vale",
+      "recipient": "The Alderwick Courier",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-025",
+      "finalItem": "ITM-ANT18-F",
+      "items": [
+        {
+          "id": "ITM-ANT18-A1",
+          "name": "Rusted Key Stems",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-18",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT18-A2",
+          "name": "Freed Key Stems",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-18",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT18-A3",
+          "name": "Typebar Basket",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-18",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT18-B1",
+          "name": "Jammed Carriage",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-18",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT18-B2",
+          "name": "Oiled Carriage",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-18",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT18-B3",
+          "name": "Platen & Roller",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-18",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT18-U",
+          "name": "Open Typewriter",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-18",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT18-F",
+          "name": "Whispering Typewriter",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-18",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT18-A1",
+        "ITM-ANT18-B1",
+        "ITM-ANT18-A1",
+        "ITM-ANT18-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT18-A1",
+        "ITM-ANT18-B1",
+        "ITM-ANT18-A1",
+        "ITM-ANT18-B1",
+        "ITM-ANT18-A1",
+        "ITM-ANT18-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT18-A1",
+            "ITM-ANT18-A1"
+          ],
+          "output": "ITM-ANT18-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT18-B1",
+            "ITM-ANT18-B1"
+          ],
+          "output": "ITM-ANT18-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT18-A2",
+            "ITM-ANT18-A2"
+          ],
+          "output": "ITM-ANT18-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT18-B2",
+            "ITM-ANT18-B2"
+          ],
+          "output": "ITM-ANT18-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT18-A3",
+            "ITM-ANT18-B3"
+          ],
+          "output": "ITM-ANT18-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT18-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT18-F"
+        }
+      ],
+      "story": "Ines Vale typed the first story about 'the shop of forgotten things' on this machine. She ended it: 'Some treasures are valuable because someone still remembers them.'"
+    },
+    {
+      "id": "ANT-19",
+      "chapter": "CH-04",
+      "order": 19,
+      "type": "linked",
+      "name": "The Velvet Opera Glasses",
+      "finalName": "Velvet Opera Glasses",
+      "owner": "Iris's mother",
+      "recipient": "Iris Vale",
+      "basePatina": 12,
+      "cleanTaps": 9,
+      "memoryBeat": "STB-026",
+      "finalItem": "ITM-ANT19-F",
+      "items": [
+        {
+          "id": "ITM-ANT19-A1",
+          "name": "Worn Velvet Barrel",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-19",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT19-A2",
+          "name": "Rewrapped Barrel",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-19",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT19-A3",
+          "name": "Opera Glass Barrel",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-19",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT19-B1",
+          "name": "Cloudy Lens",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-19",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT19-B2",
+          "name": "Clarified Lens",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-19",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT19-B3",
+          "name": "Hinge & Bridge",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-19",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT19-U",
+          "name": "Open Opera Glasses",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-19",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT19-F",
+          "name": "Velvet Opera Glasses",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-19",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT19-A1",
+        "ITM-ANT19-B1",
+        "ITM-ANT19-A1",
+        "ITM-ANT19-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT19-A1",
+        "ITM-ANT19-B1",
+        "ITM-ANT19-A1",
+        "ITM-ANT19-B1",
+        "ITM-ANT19-A1",
+        "ITM-ANT19-B1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT19-A1",
+            "ITM-ANT19-A1"
+          ],
+          "output": "ITM-ANT19-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT19-B1",
+            "ITM-ANT19-B1"
+          ],
+          "output": "ITM-ANT19-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT19-A2",
+            "ITM-ANT19-A2"
+          ],
+          "output": "ITM-ANT19-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT19-B2",
+            "ITM-ANT19-B2"
+          ],
+          "output": "ITM-ANT19-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT19-A3",
+            "ITM-ANT19-B3"
+          ],
+          "output": "ITM-ANT19-U"
+        },
+        {
+          "inputs": [
+            "ITM-ANT19-U",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT19-F"
+        }
+      ],
+      "story": "Iris's mother watched every opening night from row four through these glasses. Iris lifts them to the Atrium and sees her mother's seat full of morning light."
+    },
+    {
+      "id": "ANT-20",
+      "chapter": "CH-04",
+      "order": 20,
+      "type": "legacy",
+      "name": "The Voss Family Regulator",
+      "finalName": "Voss Family Regulator",
+      "owner": "The Voss family",
+      "recipient": "Elliot & Elias Voss",
+      "basePatina": 25,
+      "cleanTaps": 20,
+      "memoryBeat": "STB-027",
+      "finalItem": "ITM-ANT20-F",
+      "items": [
+        {
+          "id": "ITM-ANT20-A1",
+          "name": "Split Mahogany Case",
+          "lane": "A",
+          "tier": 1,
+          "antique": "ANT-20",
+          "role": "lane A tier 1"
+        },
+        {
+          "id": "ITM-ANT20-A2",
+          "name": "Joined Case",
+          "lane": "A",
+          "tier": 2,
+          "antique": "ANT-20",
+          "role": "lane A tier 2"
+        },
+        {
+          "id": "ITM-ANT20-A3",
+          "name": "Regulator Case",
+          "lane": "A",
+          "tier": 3,
+          "antique": "ANT-20",
+          "role": "lane A tier 3"
+        },
+        {
+          "id": "ITM-ANT20-B1",
+          "name": "Broken Pendulum",
+          "lane": "B",
+          "tier": 1,
+          "antique": "ANT-20",
+          "role": "lane B tier 1"
+        },
+        {
+          "id": "ITM-ANT20-B2",
+          "name": "Balanced Pendulum",
+          "lane": "B",
+          "tier": 2,
+          "antique": "ANT-20",
+          "role": "lane B tier 2"
+        },
+        {
+          "id": "ITM-ANT20-B3",
+          "name": "Pendulum Assembly",
+          "lane": "B",
+          "tier": 3,
+          "antique": "ANT-20",
+          "role": "lane B tier 3"
+        },
+        {
+          "id": "ITM-ANT20-C1",
+          "name": "Cracked Enamel Dial",
+          "lane": "C",
+          "tier": 1,
+          "antique": "ANT-20",
+          "role": "lane C tier 1"
+        },
+        {
+          "id": "ITM-ANT20-C2",
+          "name": "Restored Dial",
+          "lane": "C",
+          "tier": 2,
+          "antique": "ANT-20",
+          "role": "lane C tier 2"
+        },
+        {
+          "id": "ITM-ANT20-C3",
+          "name": "Regulator Dial",
+          "lane": "C",
+          "tier": 3,
+          "antique": "ANT-20",
+          "role": "lane C tier 3"
+        },
+        {
+          "id": "ITM-ANT20-D1",
+          "name": "Worn Escapement",
+          "lane": "D",
+          "tier": 1,
+          "antique": "ANT-20",
+          "role": "lane D tier 1"
+        },
+        {
+          "id": "ITM-ANT20-D2",
+          "name": "Tempered Escapement",
+          "lane": "D",
+          "tier": 2,
+          "antique": "ANT-20",
+          "role": "lane D tier 2"
+        },
+        {
+          "id": "ITM-ANT20-D3",
+          "name": "Heart Movement",
+          "lane": "D",
+          "tier": 3,
+          "antique": "ANT-20",
+          "role": "lane D tier 3"
+        },
+        {
+          "id": "ITM-ANT20-U1",
+          "name": "Open Regulator Case",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-20",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT20-U2",
+          "name": "Open Heart Movement",
+          "lane": "U",
+          "tier": 0,
+          "antique": "ANT-20",
+          "role": "open assembly"
+        },
+        {
+          "id": "ITM-ANT20-S1",
+          "name": "Cased Regulator",
+          "lane": "S",
+          "tier": 0,
+          "antique": "ANT-20",
+          "role": "legacy sub-antique"
+        },
+        {
+          "id": "ITM-ANT20-S2",
+          "name": "Heart Movement",
+          "lane": "S",
+          "tier": 0,
+          "antique": "ANT-20",
+          "role": "legacy sub-antique"
+        },
+        {
+          "id": "ITM-ANT20-F",
+          "name": "Voss Family Regulator",
+          "lane": "F",
+          "tier": 4,
+          "antique": "ANT-20",
+          "role": "restored antique"
+        }
+      ],
+      "drawerSequence": [
+        "ITM-ANT20-A1",
+        "ITM-ANT20-B1",
+        "ITM-ANT20-A1",
+        "ITM-ANT20-B1",
+        "ITM-THREAD-01",
+        "ITM-ANT20-A1",
+        "ITM-ANT20-B1",
+        "ITM-ANT20-A1",
+        "ITM-ANT20-B1",
+        "ITM-ANT20-A1",
+        "ITM-ANT20-B1",
+        "ITM-ANT20-C1",
+        "ITM-ANT20-D1",
+        "ITM-ANT20-C1",
+        "ITM-ANT20-D1",
+        "ITM-THREAD-01",
+        "ITM-ANT20-C1",
+        "ITM-ANT20-D1",
+        "ITM-ANT20-C1",
+        "ITM-ANT20-D1",
+        "ITM-ANT20-C1",
+        "ITM-ANT20-D1"
+      ],
+      "recipes": [
+        {
+          "inputs": [
+            "ITM-ANT20-A1",
+            "ITM-ANT20-A1"
+          ],
+          "output": "ITM-ANT20-A2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-B1",
+            "ITM-ANT20-B1"
+          ],
+          "output": "ITM-ANT20-B2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-A2",
+            "ITM-ANT20-A2"
+          ],
+          "output": "ITM-ANT20-A3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-B2",
+            "ITM-ANT20-B2"
+          ],
+          "output": "ITM-ANT20-B3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-C1",
+            "ITM-ANT20-C1"
+          ],
+          "output": "ITM-ANT20-C2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-D1",
+            "ITM-ANT20-D1"
+          ],
+          "output": "ITM-ANT20-D2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-C2",
+            "ITM-ANT20-C2"
+          ],
+          "output": "ITM-ANT20-C3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-D2",
+            "ITM-ANT20-D2"
+          ],
+          "output": "ITM-ANT20-D3"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-A3",
+            "ITM-ANT20-B3"
+          ],
+          "output": "ITM-ANT20-U1"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-U1",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT20-S1"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-C3",
+            "ITM-ANT20-D3"
+          ],
+          "output": "ITM-ANT20-U2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-U2",
+            "ITM-THREAD-01"
+          ],
+          "output": "ITM-ANT20-S2"
+        },
+        {
+          "inputs": [
+            "ITM-ANT20-S1",
+            "ITM-ANT20-S2"
+          ],
+          "output": "ITM-ANT20-F"
+        }
+      ],
+      "story": "The Voss Regulator's case holds Ada's final entry: 'We were never collectors. We were listeners.' / Beneath it, Elias's hand: 'Wind me at four, Elliot. I'll be home for tea.'"
+    }
+  ],
+  "economy": {
+    "currencies": [
+      {
+        "id": "CUR-01",
+        "name": "Patina",
+        "start": 0,
+        "cap": 9999,
+        "purchasable": false
+      }
+    ],
+    "rewards": {
+      "standardBase": 10,
+      "linkedBase": 12,
+      "legacyBase": 25,
+      "cleanBonus": 2,
+      "chapterBonus": 10,
+      "epilogueBonus": 25
+    },
+    "upgradeCost": 20,
+    "upgrades": [
+      {
+        "id": "UPG-01",
+        "chapter": "CH-01",
+        "name": "Brass Wall Sconces",
+        "cost": 20,
+        "effect": "Adds two warm brass sconces to the Front Room walls"
+      },
+      {
+        "id": "UPG-02",
+        "chapter": "CH-01",
+        "name": "Restored Shop Sign",
+        "cost": 20,
+        "effect": "Polishes the Voss & Ember sign and lights its brass border"
+      },
+      {
+        "id": "UPG-03",
+        "chapter": "CH-01",
+        "name": "Window Velvet Drape",
+        "cost": 20,
+        "effect": "Adds a patina-teal velvet drape to the front window"
+      },
+      {
+        "id": "UPG-04",
+        "chapter": "CH-02",
+        "name": "Gramophone Lamp",
+        "cost": 20,
+        "effect": "Adds a warm amber lamp beside the gramophone"
+      },
+      {
+        "id": "UPG-05",
+        "chapter": "CH-02",
+        "name": "Sheet-Music Wall",
+        "cost": 20,
+        "effect": "Hangs framed sheet-music prints with abstract notation"
+      },
+      {
+        "id": "UPG-06",
+        "chapter": "CH-02",
+        "name": "Listening Chair",
+        "cost": 20,
+        "effect": "Restores the burgundy velvet listening chair"
+      },
+      {
+        "id": "UPG-07",
+        "chapter": "CH-03",
+        "name": "Lantern Stair",
+        "cost": 20,
+        "effect": "Lights the stairwell with three hanging brass lanterns"
+      },
+      {
+        "id": "UPG-08",
+        "chapter": "CH-03",
+        "name": "Archive Cabinet Glass",
+        "cost": 20,
+        "effect": "Adds clean glass doors and brass labels to the archive cabinets"
+      },
+      {
+        "id": "UPG-09",
+        "chapter": "CH-03",
+        "name": "Writing Desk Inlay",
+        "cost": 20,
+        "effect": "Restores the writing slope's brass cipher inlay"
+      },
+      {
+        "id": "UPG-10",
+        "chapter": "CH-04",
+        "name": "Glass Dome Polish",
+        "cost": 20,
+        "effect": "Cleans the Atrium dome ribs and adds dawn sparkle"
+      },
+      {
+        "id": "UPG-11",
+        "chapter": "CH-04",
+        "name": "Dawn Pendant Lights",
+        "cost": 20,
+        "effect": "Hangs warm pendant lights around the cabinet ring"
+      },
+      {
+        "id": "UPG-12",
+        "chapter": "CH-04",
+        "name": "Memory Thread Canopy",
+        "cost": 20,
+        "effect": "Strings soft teal-gold threads between the cabinets"
+      }
+    ],
+    "cleanTaps": {
+      "standard": 8,
+      "linked": 9,
+      "legacy": 20
+    },
+    "drawerCharges": {
+      "standard": 10,
+      "linked": 11,
+      "legacy": 22
+    }
+  },
+  "story": {
+    "schema": "story/1",
+    "beats": [
+      {
+        "id": "STB-001",
+        "chapter": "CH-01",
+        "kind": "Opening",
+        "screen": "SCR-STORY-01",
+        "text": "The deed says Voss & Ember, Antiques & Repairs. / The dust says nobody has mended anything here for twelve years.",
+        "lines": [
+          "The deed says Voss & Ember, Antiques & Repairs.",
+          "The dust says nobody has mended anything here for twelve years."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-002",
+        "chapter": "CH-01",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Thomas Vale stopped this clock at 5:10 so he would never miss the 5:10 again. / Inside the case: 'For Iris — wait for me at the platform.'",
+        "lines": [
+          "Thomas Vale stopped this clock at 5:10 so he would never miss the 5:10 again.",
+          "Inside the case: 'For Iris — wait for me at the platform.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-003",
+        "chapter": "CH-01",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Lily Chen sent this melody to her sister June, who left on the last boat before the canal froze. / Thirty years later, June hums it back without knowing why.",
+        "lines": [
+          "Lily Chen sent this melody to her sister June, who left on the last boat before the canal froze.",
+          "Thirty years later, June hums it back without knowing why."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-004",
+        "chapter": "CH-01",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Ada Voss photographed the Salt Marsh Expedition with Elias laughing beside her. / On the back: 'We don't keep what's valuable, Elliot. We keep what's unfinished.'",
+        "lines": [
+          "Ada Voss photographed the Salt Marsh Expedition with Elias laughing beside her.",
+          "On the back: 'We don't keep what's valuable, Elliot. We keep what's unfinished.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-005",
+        "chapter": "CH-01",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Samuel Okoro repaired this kettle to ask Beatrice to marry him; she said yes before the water boiled. / The note inside: 'Kettle's yours. So am I.'",
+        "lines": [
+          "Samuel Okoro repaired this kettle to ask Beatrice to marry him; she said yes before the water boiled.",
+          "The note inside: 'Kettle's yours. So am I.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-006",
+        "chapter": "CH-01",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Mara Nadir left her locket for a daughter too young to remember her face. / Sana has kept the same smile in every class photo since.",
+        "lines": [
+          "Mara Nadir left her locket for a daughter too young to remember her face.",
+          "Sana has kept the same smile in every class photo since."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-007",
+        "chapter": "CH-01",
+        "kind": "Closing",
+        "screen": "SCR-CHAPTER-01",
+        "text": "Five names. Five stories with no ending. / The shop bell rings, though the door is locked.",
+        "lines": [
+          "Five names. Five stories with no ending.",
+          "The shop bell rings, though the door is locked."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-008",
+        "chapter": "CH-02",
+        "kind": "Opening",
+        "screen": "SCR-STORY-01",
+        "text": "The Listening Room still smells of rosin and rain. / On the wall, Ada's ledger reads: 'To be mended: one hundred and twelve souls.'",
+        "lines": [
+          "The Listening Room still smells of rosin and rain.",
+          "On the wall, Ada's ledger reads: 'To be mended: one hundred and twelve souls.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-009",
+        "chapter": "CH-02",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Anton Rusk built this violin for his son Pavel, who left the same week it was finished. / Pavel's granddaughter Mira plays the first note; the room seems to breathe.",
+        "lines": [
+          "Anton Rusk built this violin for his son Pavel, who left the same week it was finished.",
+          "Pavel's granddaughter Mira plays the first note; the room seems to breathe."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-010",
+        "chapter": "CH-02",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Cora Bell recorded 'Lantern Quay' for the night shift at the canal lock. / Her niece Devon finds the record still sounds like the tide coming in.",
+        "lines": [
+          "Cora Bell recorded 'Lantern Quay' for the night shift at the canal lock.",
+          "Her niece Devon finds the record still sounds like the tide coming in."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-011",
+        "chapter": "CH-02",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Wren Halloway left his drum for Owen, promising to return before the carnival ended. / Owen kept the beat in his toy shop for fifty years; tomorrow he returns it with two tickets.",
+        "lines": [
+          "Wren Halloway left his drum for Owen, promising to return before the carnival ended.",
+          "Owen kept the beat in his toy shop for fifty years; tomorrow he returns it with two tickets."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-012",
+        "chapter": "CH-02",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Jules Marchand played this accordion for every crew that left Alderwick hungry. / His granddaughter Celine sets the table for one more chair.",
+        "lines": [
+          "Jules Marchand played this accordion for every crew that left Alderwick hungry.",
+          "His granddaughter Celine sets the table for one more chair."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-013",
+        "chapter": "CH-02",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Elowen Pryce kept this harp for the student who never came to her final lesson. / The student was Ada Voss. The song was for a boy who forgot how to sit still: Elias.",
+        "lines": [
+          "Elowen Pryce kept this harp for the student who never came to her final lesson.",
+          "The student was Ada Voss. The song was for a boy who forgot how to sit still: Elias."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-014",
+        "chapter": "CH-02",
+        "kind": "Closing",
+        "screen": "SCR-CHAPTER-01",
+        "text": "Elias left twelve years ago with a caravan and a ledger of unfinished stories. / He has been returning them, one town at a time. The shop was never abandoned. It was waiting.",
+        "lines": [
+          "Elias left twelve years ago with a caravan and a ledger of unfinished stories.",
+          "He has been returning them, one town at a time. The shop was never abandoned. It was waiting."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-015",
+        "chapter": "CH-03",
+        "kind": "Opening",
+        "screen": "SCR-STORY-01",
+        "text": "Upstairs, the door behind the rain opens onto Ada's House of Echoes. / Every object here is still waiting for someone to remember it.",
+        "lines": [
+          "Upstairs, the door behind the rain opens onto Ada's House of Echoes.",
+          "Every object here is still waiting for someone to remember it."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-016",
+        "chapter": "CH-03",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Edwin Marlow mapped a route under Lantern Quay that the old canal guides called the Thread. / The needle points not north, but home.",
+        "lines": [
+          "Edwin Marlow mapped a route under Lantern Quay that the old canal guides called the Thread.",
+          "The needle points not north, but home."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-017",
+        "chapter": "CH-03",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Constance Pike kept the first unclaimed-things ledger behind this desk. / Her rule, in ink: 'Nothing is worthless once someone is willing to listen.'",
+        "lines": [
+          "Constance Pike kept the first unclaimed-things ledger behind this desk.",
+          "Her rule, in ink: 'Nothing is worthless once someone is willing to listen.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-018",
+        "chapter": "CH-03",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Mei Lin fired two swallow vases; one crossed the sea with her sister, one stayed on the Quay. / A letter tucked inside: 'When the swallows face each other, we are both home.'",
+        "lines": [
+          "Mei Lin fired two swallow vases; one crossed the sea with her sister, one stayed on the Quay.",
+          "A letter tucked inside: 'When the swallows face each other, we are both home.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-019",
+        "chapter": "CH-03",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Bram Tulley lit the lighthouse with this lantern for forty winters. / A tag in his hand: 'For the shop that kept my boy's story safe.'",
+        "lines": [
+          "Bram Tulley lit the lighthouse with this lantern for forty winters.",
+          "A tag in his hand: 'For the shop that kept my boy's story safe.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-020",
+        "chapter": "CH-03",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "The glass slides show Elias and half of Alderwick carrying crates out of a flooded archive. / They were not fleeing. They were making room for the stories to come home.",
+        "lines": [
+          "The glass slides show Elias and half of Alderwick carrying crates out of a flooded archive.",
+          "They were not fleeing. They were making room for the stories to come home."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-021",
+        "chapter": "CH-03",
+        "kind": "Closing",
+        "screen": "SCR-CHAPTER-01",
+        "text": "The last slide shows Ada and Elias under the shop, standing in a round room of cabinets. / The Atrium. And on the final case, a name Elliot knows: Voss.",
+        "lines": [
+          "The last slide shows Ada and Elias under the shop, standing in a round room of cabinets.",
+          "The Atrium. And on the final case, a name Elliot knows: Voss."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-022",
+        "chapter": "CH-04",
+        "kind": "Opening",
+        "screen": "SCR-STORY-01",
+        "text": "The Atrium opens at dawn: a ring of empty cabinets under a glass dome. / Twenty places. Twenty stories. One empty pedestal at the centre.",
+        "lines": [
+          "The Atrium opens at dawn: a ring of empty cabinets under a glass dome.",
+          "Twenty places. Twenty stories. One empty pedestal at the centre."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-023",
+        "chapter": "CH-04",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "The Founders' Circle set this sundial to mark the hour the Quay was saved from the great flood. / The shadow falls on a door: the lighthouse gate.",
+        "lines": [
+          "The Founders' Circle set this sundial to mark the hour the Quay was saved from the great flood.",
+          "The shadow falls on a door: the lighthouse gate."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-024",
+        "chapter": "CH-04",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Rosalie Hart played this calliope to call the lost home from the fair. / Her great-granddaughter Pip hears the first note and knows the route back to Alderwick.",
+        "lines": [
+          "Rosalie Hart played this calliope to call the lost home from the fair.",
+          "Her great-granddaughter Pip hears the first note and knows the route back to Alderwick."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-025",
+        "chapter": "CH-04",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Ines Vale typed the first story about 'the shop of forgotten things' on this machine. / She ended it: 'Some treasures are valuable because someone still remembers them.'",
+        "lines": [
+          "Ines Vale typed the first story about 'the shop of forgotten things' on this machine.",
+          "She ended it: 'Some treasures are valuable because someone still remembers them.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-026",
+        "chapter": "CH-04",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "Iris's mother watched every opening night from row four through these glasses. / Iris lifts them to the Atrium and sees her mother's seat full of morning light.",
+        "lines": [
+          "Iris's mother watched every opening night from row four through these glasses.",
+          "Iris lifts them to the Atrium and sees her mother's seat full of morning light."
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-027",
+        "chapter": "CH-04",
+        "kind": "Memory",
+        "screen": "SCR-MEMORY-01",
+        "text": "The Voss Regulator's case holds Ada's final entry: 'We were never collectors. We were listeners.' / Beneath it, Elias's hand: 'Wind me at four, Elliot. I'll be home for tea.'",
+        "lines": [
+          "The Voss Regulator's case holds Ada's final entry: 'We were never collectors. We were listeners.'",
+          "Beneath it, Elias's hand: 'Wind me at four, Elliot. I'll be home for tea.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-028",
+        "chapter": "CH-04",
+        "kind": "Closing",
+        "screen": "SCR-CHAPTER-01",
+        "text": "The pedestal is empty because the Voss story is not an object. It is what happens next. / Where will Elliot set the Regulator?",
+        "lines": [
+          "The pedestal is empty because the Voss story is not an object. It is what happens next.",
+          "Where will Elliot set the Regulator?"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-029",
+        "chapter": "CH-04",
+        "kind": "Final Choice",
+        "screen": "SCR-FINAL-01",
+        "text": "By the window: 'The shop will be a museum that still mends things.' / Over the workbench: 'The shop will be a workshop that never stops remembering.'",
+        "lines": [
+          "By the window: 'The shop will be a museum that still mends things.'",
+          "Over the workbench: 'The shop will be a workshop that never stops remembering.'"
+        ],
+        "maxTwoLines": true
+      },
+      {
+        "id": "STB-030",
+        "chapter": "CH-04",
+        "kind": "Epilogue",
+        "screen": "SCR-EPILOGUE-01",
+        "text": "At four o'clock, the Regulator chimes. The bell above the door rings. / Elias steps in out of the rain, carrying one last story. 'Where shall we put it?'",
+        "lines": [
+          "At four o'clock, the Regulator chimes. The bell above the door rings.",
+          "Elias steps in out of the rain, carrying one last story. 'Where shall we put it?'"
+        ],
+        "maxTwoLines": true
+      }
+    ],
+    "chapterOpening": {
+      "CH-01": "STB-001",
+      "CH-02": "STB-008",
+      "CH-03": "STB-015",
+      "CH-04": "STB-022"
+    },
+    "chapterClosing": {
+      "CH-01": "STB-007",
+      "CH-02": "STB-014",
+      "CH-03": "STB-021",
+      "CH-04": "STB-028"
+    },
+    "finalChoice": {
+      "id": "CHOICE-01",
+      "options": [
+        "CHOICE-01A",
+        "CHOICE-01B"
+      ],
+      "labels": [
+        "By the window",
+        "Over the workbench"
+      ],
+      "epilogues": [
+        "The shop will be a museum that still mends things.",
+        "The shop will be a workshop that never stops remembering."
+      ]
+    }
+  }
+}

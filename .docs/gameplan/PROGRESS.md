@@ -2,7 +2,7 @@
 
 - **Game slug:** `antique-shop-merge`
 - **Output root (absolute):** `C:\Work\Game-dev\antique-shop-merge\.docs\gameplan\`
-- **Repository:** `https://github.com/WaterWheelSite/antique-shop-merge` (private; created 2026-12-30; `DEC-001` records why `WaterWheelSite` rather than the unrelated/inaccessible `waterwheel` org)
+- **Repository:** `https://github.com/WaterWheelSite/antique-shop-merge` (public; created private 2026-12-30 and made public at user request the same day; `DEC-001` records why `WaterWheelSite` rather than the unrelated/inaccessible `waterwheel` org)
 - **Preset:** **Standard** (`ASM-001`; default rule — owner confirmation pending `OQ-002`)
 - **Mode:** **one-go** — Checkpoints 1–3 completed in one run with no `"continue"` waits (`ASM-021`, `DEC-002`)
 - **Last updated:** 2026-12-30

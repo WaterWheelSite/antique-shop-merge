@@ -73,7 +73,7 @@ python tools/validate_package.py
 
 ## Repository note
 
-The repository is hosted under the user's studio organization **`WaterWheelSite`** (`https://github.com/WaterWheelSite/antique-shop-merge`, private). The literal GitHub org `waterwheel` is an unrelated organization that this account cannot administer (HTTP 403 on repo creation), so `WaterWheelSite` was used and the decision recorded as `DEC-001` in `.docs/gameplan/registers/decision-log.md`.
+The repository is hosted under the user's studio organization **`WaterWheelSite`** (`https://github.com/WaterWheelSite/antique-shop-merge`, public). The literal GitHub org `waterwheel` is an unrelated organization that this account cannot administer (HTTP 403 on repo creation), so `WaterWheelSite` was used and the decision recorded as `DEC-001` in `.docs/gameplan/registers/decision-log.md`.
 
 ## Status labels
 

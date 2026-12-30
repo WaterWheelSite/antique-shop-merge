@@ -4,7 +4,7 @@
 
 - **Game:** Antique Shop Merge — The Shop of Forgotten Things (slug `antique-shop-merge`)
 - **Output root:** `C:\Work\Game-dev\antique-shop-merge\.docs\gameplan\`
-- **Repository:** `https://github.com/WaterWheelSite/antique-shop-merge` (private; created 2026-12-30, `DEC-001`)
+- **Repository:** `https://github.com/WaterWheelSite/antique-shop-merge` (public; created 2026-12-30 and made public at user request, `DEC-001`)
 - **Preset:** **Standard** (`ASM-001`; default rule — owner confirmation pending `OQ-002`)
 - **Mode:** **one-go** — Checkpoints 1, 2 and 3 completed in one run with no `"continue"` waits (`ASM-021`, `DEC-002`)
 - **Date:** 2026-12-30 · **Status:** design package complete at design level; **Gate 4 `HOLD — awaiting prototype test results`** (`OQ-001`); **Gate 6 `HOLD — verification pending`**

@@ -9,7 +9,7 @@ Schema: `schemas/game-profile.schema.json` (skill). Profile version **1.0** · D
 - **Tagline (FACT-USER):** "Some treasures are valuable because they're rare. Others are valuable because someone, somewhere, still remembers them."
 - **One-line concept:** A cozy, story-driven merge puzzle adventure in which Elliot restores broken antiques from his vanished grandfather's shop and uncovers the unfinished stories hidden inside them.
 - **Source material:** User brief for Antique Shop Merge (FACT-USER). Names, town, shop, cast, 20 antiques, mechanics and numbers not supplied by the user are original design proposals recorded as `ASM`/`DEC`.
-- **Repository:** `https://github.com/WaterWheelSite/antique-shop-merge` (private; `DEC-001`).
+- **Repository:** `https://github.com/WaterWheelSite/antique-shop-merge` (public; `DEC-001`).
 - **Evidence convention:** `FACT-USER`, `FACT-PROJECT`, `MEASURED`, `ASM`, `PROPOSAL`, `DEC`, `OQ`, `RSK`.
 
 ## Experience
